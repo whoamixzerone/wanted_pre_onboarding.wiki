@@ -21,6 +21,9 @@ URI: http://localhost:3000
     {
     <br/>
     &nbsp;&nbsp;&nbsp;&nbsp;
+    "id": 1,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
     "positions": "백엔드 주니어 개발자",
     <br/>
     &nbsp;&nbsp;&nbsp;&nbsp;
