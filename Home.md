@@ -1,0 +1,104 @@
+Welcome to the wanted_pre_onboarding wiki!
+
+URI: http://localhost:3000
+
+# API 설계
+<table>
+<tr>
+    <th>Type</th><th>Endpoint</th><th>기능</th><th>Request</th><th>Response</th>
+</tr>
+<tr>
+    <td>POST</td>
+    <td>/posts</td>
+    <td>채용공고 등록</td>
+    <td>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "id": 1,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "positions": "백엔드 주니어 개발자",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "money": 1000000,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "content": "원티드랩에서 백엔드 주니어 개발자를 채용합니다. 자격요건은..",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "skill": "Python"
+    <br/>
+    }
+    </td>
+    <td>201(Created)</td>
+</tr>
+<tr>
+    <td>PATCH</td>
+    <td>/posts/:id</td>
+    <td>채용공고 수정</td>
+    <td>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "positions": "백엔드 주니어 개발자",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "money": 1500000,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "content": "원티드랩에서 백엔드 주니어 개발자를 '적극' 채용합니다. 자격요건은..",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "skill": "Python"
+    <br/>
+    }
+    </td>
+    <td>204(No Content)</td>
+</tr>
+<tr>
+    <td>DELETE</td>
+    <td>/posts/:id</td>
+    <td>채용공고 삭제</td>
+    <td></td>
+    <td>204(No Content)</td>
+</tr>
+<tr>
+    <td>GET</td>
+    <td>/posts</td>
+    <td>채용공고 목록</td>
+    <td></td>
+    <td>
+    200(OK)
+    <br/>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "id": 1,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "positions": "백엔드 주니어 개발자",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "money": 1000000,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "content": "원티드랩에서 백엔드 주니어 개발자를 채용합니다. 자격요건은..",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "skill": "Python"
+    <br/>
+    },    
+    <br/>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    ...
+    <br/>
+    }
+    </td>
+</tr>
+</table>
+
+# 요구사항
+* 채용공고 등록
