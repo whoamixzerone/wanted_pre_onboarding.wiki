@@ -101,4 +101,7 @@ URI: http://localhost:3000
 </table>
 
 # 요구사항
-* 채용공고 등록
+* 👉[Click 채용공고 등록](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EB%93%B1%EB%A1%9D)
+* 👉[Click 채용공고 수정]()
+* 👉[Click 채용공고 삭제]()
+* 👉[Click 채용공고 목록 조회]()
