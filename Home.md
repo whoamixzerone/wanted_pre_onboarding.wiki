@@ -110,10 +110,22 @@ URI: http://localhost:3000
     "money": 1000000,
     <br/>
     &nbsp;&nbsp;&nbsp;&nbsp;
-    "content": "원티드랩에서 백엔드 주니어 개발자를 채용합니다. 자격요건은..",
+    "skill": "Python"
     <br/>
     &nbsp;&nbsp;&nbsp;&nbsp;
-    "skill": "Python"
+    "Company": {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        "corp": "원티드랩",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+         "country": "한국",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+         "area": "서울"
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    }
     <br/>
     },    
     <br/>
