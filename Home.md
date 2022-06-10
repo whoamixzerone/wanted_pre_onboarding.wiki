@@ -11,7 +11,7 @@ URI: http://localhost:3000
 # API 설계
 <table>
 <tr>
-    <th>Type</th><th>Endpoint</th><th>기능</th><th>Request</th><th>Response</th>
+    <th>Method</th><th>Endpoint</th><th>기능</th><th>Request</th><th>Response</th>
 </tr>
 <tr>
     <td>POST</td>
