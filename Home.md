@@ -2,6 +2,12 @@ Welcome to the wanted_pre_onboarding wiki!
 
 URI: http://localhost:3000
 
+# 요구사항
+* 👉[Click 채용공고 등록](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EB%93%B1%EB%A1%9D)
+* 👉[Click 채용공고 수정](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EC%88%98%EC%A0%95)
+* 👉[Click 채용공고 삭제]()
+* 👉[Click 채용공고 목록 조회]()
+
 # API 설계
 <table>
 <tr>
@@ -99,9 +105,3 @@ URI: http://localhost:3000
     </td>
 </tr>
 </table>
-
-# 요구사항
-* 👉[Click 채용공고 등록](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EB%93%B1%EB%A1%9D)
-* 👉[Click 채용공고 수정]()
-* 👉[Click 채용공고 삭제]()
-* 👉[Click 채용공고 목록 조회]()
