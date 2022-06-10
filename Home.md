@@ -61,7 +61,7 @@ URI: http://localhost:3000
     </td>
 </tr>
 <tr>
-    <td>PATCH</td>
+    <td>PUT</td>
     <td>/posts/:id</td>
     <td>채용공고 수정</td>
     <td>
@@ -81,7 +81,7 @@ URI: http://localhost:3000
     <br/>
     }
     </td>
-    <td>204(No Content)</td>
+    <td>302(Found) Redirect</td>
 </tr>
 <tr>
     <td>DELETE</td>
