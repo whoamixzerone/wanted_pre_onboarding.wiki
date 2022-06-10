@@ -6,7 +6,7 @@ URI: http://localhost:3000
 * 👉[Click 채용공고 등록](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EB%93%B1%EB%A1%9D)
 * 👉[Click 채용공고 수정](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EC%88%98%EC%A0%95)
 * 👉[Click 채용공고 삭제](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EC%82%AD%EC%A0%9C)
-* 👉[Click 채용공고 목록 조회]()
+* 👉[Click 채용공고 목록 조회](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 
 # API 설계
 <table>
