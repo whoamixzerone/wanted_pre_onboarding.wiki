@@ -88,7 +88,7 @@ URI: http://localhost:3000
     <td>/posts/:id</td>
     <td>채용공고 삭제</td>
     <td></td>
-    <td>204(No Content)</td>
+    <td>302(Found) Redirect</td>
 </tr>
 <tr>
     <td>GET</td>
