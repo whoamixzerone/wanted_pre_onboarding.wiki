@@ -21,6 +21,25 @@ URI: http://localhost:3000
     {
     <br/>
     &nbsp;&nbsp;&nbsp;&nbsp;
+    "positions": "백엔드 주니어 개발자",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "money": 1000000,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "content": "원티드랩에서 백엔드 주니어 개발자를 채용합니다. 자격요건은..",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "skill": "Python"
+    <br/>
+    }
+    </td>
+    <td>
+    201(Created)
+    <br/>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
     "id": 1,
     <br/>
     &nbsp;&nbsp;&nbsp;&nbsp;
@@ -37,7 +56,6 @@ URI: http://localhost:3000
     <br/>
     }
     </td>
-    <td>201(Created)</td>
 </tr>
 <tr>
     <td>PATCH</td>
