@@ -7,6 +7,9 @@ URI: http://localhost:3000
 * 👉[Click 채용공고 수정](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EC%88%98%EC%A0%95)
 * 👉[Click 채용공고 삭제](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EC%82%AD%EC%A0%9C)
 * 👉[Click 채용공고 목록 조회](https://github.com/whoamixzerone/wanted_pre_onboarding/wiki/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+* 👉[Click 채용공고 검색 조회]()
+* 👉[Click 채용공고 상세 조회]()
+* 👉[Click 채용공고 지원 등록]()
 
 # API 설계
 <table>
@@ -133,6 +136,134 @@ URI: http://localhost:3000
     <br/>
     &nbsp;&nbsp;&nbsp;&nbsp;
     ...
+    <br/>
+    }
+    </td>
+</tr>
+<tr>
+    <td>GET</td>
+    <td>/posts?search=Django</td>
+    <td>채용공고 검색 조회</td>
+    <td></td>
+    <td>
+    200(OK)
+    <br/>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "id": 1,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "positions": "백엔드 주니어 개발자",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "money": 1000000,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "skill": "Django"
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "Company": {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        "corp": "원티드랩",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+         "country": "한국",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+         "area": "서울"
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    }
+    <br/>
+    },    
+    <br/>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    ...
+    <br/>
+    }
+    </td>
+</tr>
+<tr>
+    <td>GET</td>
+    <td>/posts/:id</td>
+    <td>채용공고 상세 조회</td>
+    <td></td>
+    <td>
+    200(OK)
+    <br/>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "id": 2,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "positions": "백엔드 주니어 개발자",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "money": 1000000,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "skill": "Django"
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "Company": {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        "corp": "원티드랩",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+         "country": "한국",
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+         "area": "서울"
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    },
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "corpPosts": [
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    1,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    2
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    ]
+    <br/>
+    }
+    </td>
+</tr>
+<tr>
+    <td>POST</td>
+    <td>/posts/:id/application</td>
+    <td>채용공고 지원 등록</td>
+    <td>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    Cookie: "userId=1"
+    <br/>
+    }
+    </td>
+    <td>
+    201(Created)
+    <br/>
+    {
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "id": 1,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "userId": 1,
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    "postId": 1
     <br/>
     }
     </td>
